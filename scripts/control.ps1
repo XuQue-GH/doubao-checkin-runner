@@ -15,6 +15,9 @@ public class W {
 }
 "@
 
+git config user.name 'doubao-runner'
+git config user.email 'doubao-runner@users.noreply.github.com'
+
 function Shot([string]$tag) {
   New-Item -ItemType Directory -Force -Path shots | Out-Null
   $ts = Get-Date -Format 'MMdd-HHmmss'
@@ -45,7 +48,7 @@ function Shot([string]$tag) {
   }
   git add shots 2>$null
   git commit -m "shot $ts $tag" --quiet 2>$null
-  git push --quiet 2>$null
+  git push origin HEAD:main --quiet 2>$null
   Write-Host "SHOT $ts"
 }
 
