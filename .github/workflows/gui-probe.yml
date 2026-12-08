@@ -1,0 +1,45 @@
+name: gui-probe
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Session and GUI probe
+        shell: pwsh
+        run: |
+          whoami | Out-File probe.txt
+          query session | Out-File probe.txt -Append
+          Start-Process notepad.exe
+          Start-Sleep -Seconds 6
+          Get-Process notepad | Select-Object Id,SessionId,MainWindowTitle,MainWindowHandle | Format-List | Out-File probe.txt -Append
+          Add-Type -AssemblyName System.Windows.Forms
+          Add-Type -AssemblyName System.Drawing
+          $bounds=[System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+          "screen: $($bounds.Width)x$($bounds.Height)" | Out-File probe.txt -Append
+          $bmp=New-Object System.Drawing.Bitmap $bounds.Width,$bounds.Height
+          $g=[System.Drawing.Graphics]::FromImage($bmp)
+          $g.CopyFromScreen($bounds.Location,[System.Drawing.Point]::Empty,$bounds.Size)
+          $bmp.Save("$pwd\screen.png",[System.Drawing.Imaging.ImageFormat]::Png)
+          Add-Type @"
+          using System; using System.Runtime.InteropServices;
+          public class PW { [DllImport("user32.dll")] public static extern bool PrintWindow(IntPtr hwnd, IntPtr hDC, uint nFlags); }
+          "@
+          $p=Get-Process notepad | Select-Object -First 1
+          $bmp2=New-Object System.Drawing.Bitmap 800,600
+          $g2=[System.Drawing.Graphics]::FromImage($bmp2)
+          $hdc=$g2.GetHdc()
+          $ok=[PW]::PrintWindow($p.MainWindowHandle,$hdc,2)
+          $g2.ReleaseHdc($hdc)
+          $bmp2.Save("$pwd\notepad.png")
+          "printwindow=$ok" | Out-File probe.txt -Append
+          Get-Content probe.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: probe
+          path: |
+            screen.png
+            notepad.png
+            probe.txt
