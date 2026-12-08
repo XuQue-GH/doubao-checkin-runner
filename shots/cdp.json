@@ -1,0 +1,42 @@
+[ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9333/devtools/page/2B78539DB1636A60B9A5AFB174FA574F",
+   "id": "2B78539DB1636A60B9A5AFB174FA574F",
+   "title": "doubao://doubao-chat/cross-site-support/",
+   "type": "other",
+   "url": "doubao://doubao-chat/cross-site-support/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/2B78539DB1636A60B9A5AFB174FA574F"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9333/devtools/page/E9BF6D271C124FB2A0F68243D28E13DA",
+   "id": "E9BF6D271C124FB2A0F68243D28E13DA",
+   "title": "豆包",
+   "type": "page",
+   "url": "doubao://doubao-launcher/chat?viewId=101",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/E9BF6D271C124FB2A0F68243D28E13DA"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9333/devtools/page/A8820107CE0DB2CDEB73DBF022DAAFD0",
+   "id": "A8820107CE0DB2CDEB73DBF022DAAFD0",
+   "title": "doubao://doubao-background",
+   "type": "page",
+   "url": "doubao://doubao-background/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/A8820107CE0DB2CDEB73DBF022DAAFD0"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9333/devtools/page/D0B6FB219E1FEDF059A6B9F844DA31AB",
+   "id": "D0B6FB219E1FEDF059A6B9F844DA31AB",
+   "title": "豆包",
+   "type": "page",
+   "url": "doubao://doubao-chat/chat",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/D0B6FB219E1FEDF059A6B9F844DA31AB"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9333/devtools/page/487B960115A5336E2DF875DB387044C6",
+   "id": "487B960115A5336E2DF875DB387044C6",
+   "parentId": "D0B6FB219E1FEDF059A6B9F844DA31AB",
+   "title": "https://www.doubao.com/drive-iframe/drive/home/",
+   "type": "iframe",
+   "url": "https://www.doubao.com/drive-iframe/drive/home/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/487B960115A5336E2DF875DB387044C6"
+} ]
