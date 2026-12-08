@@ -1,0 +1,1 @@
+JSON.stringify({cap:(window.__cap||[]).length,last:(window.__cap||[]).slice(-3),res:performance.getEntriesByType('resource').map(e=>e.name).filter(n=>/campaign|checkin|landing|credit|alice/.test(n)).slice(-30),href:location.href})
