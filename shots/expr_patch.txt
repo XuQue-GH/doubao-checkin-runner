@@ -1,0 +1,10 @@
+(() => {
+  if (window.__patched) return 'already';
+  window.__patched = 1; window.__cap = [];
+  const XO = XMLHttpRequest.prototype.open, XS = XMLHttpRequest.prototype.send;
+  XMLHttpRequest.prototype.open = function(m,u){ this.__m=m; this.__u=u; return XO.apply(this,arguments); };
+  XMLHttpRequest.prototype.send = function(b){ this.addEventListener('load', function(){ const u=this.__u||''; window.__cap.push({m:this.__m,u:u,b:String(b).slice(0,500),r:(this.responseText||'').slice(0,3000),s:this.status}); }); return XS.apply(this,arguments); };
+  const of = window.fetch;
+  window.fetch = async function(...a){ const res = await of.apply(this,a); try{ const u=(a[0]&&a[0].url)||a[0]||''; const t=await res.clone().text(); window.__cap.push({m:'fetch',u:u,b:String(a[1]&&a[1].body).slice(0,500),r:t.slice(0,3000),s:res.status}); }catch(e){} return res; };
+  return 'patched';
+})()
