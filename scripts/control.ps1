@@ -67,6 +67,10 @@ $repo = $env:REPO
 $issue = $env:ISSUE
 $headers = @{ Authorization = "Bearer $env:GITHUB_TOKEN"; 'User-Agent' = 'doubao-runner'; Accept = 'application/vnd.github+json' }
 $lastId = 0
+try {
+  $init = Invoke-RestMethod -Uri "https://api.github.com/repos/$repo/issues/$issue/comments?per_page=100" -Headers $headers -ErrorAction Stop
+  if ($init) { $lastId = [int64](($init | Measure-Object -Property id -Maximum).Maximum) }
+} catch { Write-Host "init comments err: $_" }
 $deadline = (Get-Date).AddMinutes(320)
 while ((Get-Date) -lt $deadline) {
   try {
