@@ -1,0 +1,24 @@
+[
+ {
+  "url": "https://www.doubao.com/alice/ug/campaign/landing/report?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2952607467337947&pc_version=2.38.20&doubao_pc_version=2.38.20&web_id=7716905870961526298&tea_uuid=2952607467337947&region=US&sys_region=US&samantha_web=1&web_platform=desktop&use-olympus-account=1&runtime=web&runtime_version=3.47.5&client_platform=pc_client&chromium_version=147.0.7727.149&channel=win&fp=verify_2952607467337947&web_tab_id=a4c14ff0-b044-4fef-b9d1-8d86e004afac&msToken=SIjunOub1uf1CB42bRcCkWVK3PTkNpdO77B5y2fEljAPAl0OMOMNZauvAUe2s1qSg27TPZepH9Wp1pF4EybcrD9ETrbMg84ks1vf9avUwBwAaa6c1Stz2D1Ut3YVp77aUnvYJ4CC6bpH4HzA727RagAgcIJHYsA%3D&a_bogus=xy0Vkztydq8ncVFS8OnU7bQXoCElNPWyxMiOSKH5eoPGLqUO0xqtmcAfbKF04BQUBuDIPq37PVSgbxnPNYftRAHkzmkDuxhjzz9AVt6L0HrkGPkhnp6TCYtLqvBc%2F5yE8Oltx16IItsrhDH-wZa0Upl7SKPo4QwZKpQjkmJitV4IgPGJHrGKHE%3D%3D",
+  "method": "POST",
+  "postData": "{\"event_type\":\"cold_start\",\"biz_event_name\":\"cold_start\"}",
+  "ctype": "application/json"
+ },
+ {
+  "url": "https://www.doubao.com/alice/ug/campaign/landing/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2952607467337947&pc_version=2.38.20&doubao_pc_version=2.38.20&web_id=7716905870961526298&tea_uuid=2952607467337947&region=US&sys_region=US&samantha_web=1&web_platform=desktop&use-olympus-account=1&runtime=web&runtime_version=3.47.5&client_platform=pc_client&chromium_version=147.0.7727.149&channel=win&fp=verify_2952607467337947&web_tab_id=a4c14ff0-b044-4fef-b9d1-8d86e004afac&msToken=SIjunOub1uf1CB42bRcCkWVK3PTkNpdO77B5y2fEljAPAl0OMOMNZauvAUe2s1qSg27TPZepH9Wp1pF4EybcrD9ETrbMg84ks1vf9avUwBwAaa6c1Stz2D1Ut3YVp77aUnvYJ4CC6bpH4HzA727RagAgcIJHYsA%3D&a_bogus=DfsRhtSwDx5Rcd%2FGuKn77jp1GKyMNPWyoBTOSKnRHoPTyq0Oz2qvmiZfnqFWsT5UMYm5PFIHxVCMYEDPqb5rV19komkfuZ4jzt9AVt6LZH7kGPihn3W0CYbowvBaARLEmO1vxIfI6tBNhEH-i3riUpAHeKP94QXZO3QRkD7i7V-IgTGt7%2Fu%3D",
+  "method": "POST",
+  "postData": "{}",
+  "ctype": "application/json"
+ },
+ {
+  "url": "chrome://doubao-launcher/static/js/async/s2-ug-sidebar-landing-popup.88c063b62e.js",
+  "method": "GET"
+ },
+ {
+  "url": "https://www.doubao.com/alice/ug/campaign/v3/detail/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2952607467337947&pc_version=2.38.20&doubao_pc_version=2.38.20&web_id=7716905870961526298&tea_uuid=2952607467337947&region=US&sys_region=US&samantha_web=1&web_platform=desktop&use-olympus-account=1&runtime=web&runtime_version=3.47.5&client_platform=pc_client&chromium_version=147.0.7727.149&channel=win&fp=verify_2952607467337947&web_tab_id=a4c14ff0-b044-4fef-b9d1-8d86e004afac&msToken=SIjunOub1uf1CB42bRcCkWVK3PTkNpdO77B5y2fEljAPAl0OMOMNZauvAUe2s1qSg27TPZepH9Wp1pF4EybcrD9ETrbMg84ks1vf9avUwBwAaa6c1Stz2D1Ut3YVp77aUnvYJ4CC6bpH4HzA727RagAgcIJHYsA%3D&a_bogus=D6URg7UEQpRcCV%2FS8KcX7Gq1XAxlrBuy2liQSFr5SoPYyZUOMdFJm7aVJKTWsTOUBbDCPq17OVS7bDDcNu4b3IHpwmkku%2Fzy0G9nVy8LMHHDTPihnZWTCEboovBaAc6E8KltxlvIItsxhD1-kpa0UQl7SKTHsmwZ%2FZdbkmJNHV-2gTUG3V2DSgm%3D",
+  "method": "POST",
+  "postData": "{\"campaign_group_code\":\"pc_incentive_task_mvp_v3\"}",
+  "ctype": "application/json"
+ }
+]
