@@ -1,0 +1,1 @@
+JSON.stringify({n:(window.__cap||[]).length,all:(window.__cap||[]),href:location.href})
