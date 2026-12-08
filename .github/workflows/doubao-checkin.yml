@@ -1,0 +1,23 @@
+name: doubao-checkin
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  checkin:
+    runs-on: windows-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Doubao
+        shell: pwsh
+        env:
+          INSTALLER_URL: https://github.com/XuQue-GH/doubao-checkin-runner/releases/download/win-client-v1/Doubao-Setup.exe
+        run: ./scripts/install.ps1
+      - name: Control loop
+        shell: pwsh
+        env:
+          REPO: XuQue-GH/doubao-checkin-runner
+          ISSUE: "1"
+        run: ./scripts/control.ps1
