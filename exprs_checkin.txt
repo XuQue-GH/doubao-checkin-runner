@@ -1,0 +1,13 @@
+(async () => {
+  window.__cap = [];
+  const XO = XMLHttpRequest.prototype.open, XS = XMLHttpRequest.prototype.send;
+  XMLHttpRequest.prototype.open = function(m,u){ this.__m=m; this.__u=u; return XO.apply(this,arguments); };
+  XMLHttpRequest.prototype.send = function(b){ this.addEventListener('load', function(){ const u=this.__u||''; if(/campaign|checkin|landing|credit/.test(u)) window.__cap.push({m:this.__m,u:u,b:b,r:(this.responseText||'').slice(0,3000),s:this.status}); }); return XS.apply(this,arguments); };
+  const of = window.fetch;
+  window.fetch = async function(...a){ const res = await of.apply(this,a); try{ const u=(a[0]&&a[0].url)||a[0]||''; if(/campaign|checkin|landing|credit/.test(u)){ const t=await res.clone().text(); window.__cap.push({m:'fetch',u:u,b:a[1]&&a[1].body,r:t.slice(0,3000),s:res.status}); } }catch(e){} return res; };
+  const btn=[...document.querySelectorAll('button,div,span')].find(e=>e.textContent.trim()==='立即签到');
+  if(!btn) return JSON.stringify({found:false,text:document.body.innerText.slice(0,300)});
+  btn.click();
+  await new Promise(r=>setTimeout(r,4000));
+  return JSON.stringify({found:true, cap:window.__cap});
+})()
