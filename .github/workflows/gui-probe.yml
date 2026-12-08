@@ -36,7 +36,9 @@ jobs:
           $bmp2.Save("$pwd\notepad.png")
           "printwindow=$ok" | Out-File probe.txt -Append
           Get-Content probe.txt
+          exit 0
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: probe
           path: |
