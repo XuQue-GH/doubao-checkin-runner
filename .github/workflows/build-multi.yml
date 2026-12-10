@@ -2,6 +2,8 @@ name: Build MuseBrowser IPA (multi-channel)
 
 on:
   workflow_dispatch:
+  push:
+    branches: [muse-build]
 
 jobs:
   build:
